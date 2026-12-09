@@ -9,6 +9,10 @@ project adheres to semantic versioning.
 
 ### Added
 
+- `.howlproject` marker (`howlinstinct`) onboarding the repository to canonical
+  HowlProject planning in `howl-workspace` (`projects/howlinstinct/`), along
+  with a `## Canonical Planning` section in `README.md` and a CI canonical
+  placement guard in `.github/workflows/test.yml`.
 - `howlinstinct interop --json` prints the `howl.interop/v1` descriptor from
   the Howl interop contract, built from the live command tree: every command
   and flag, the documents each emits, and the exit-code table. `howl doctor`
