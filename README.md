@@ -293,6 +293,10 @@ The shipped evaluation numbers measure a word-overlap baseline and say nothing
 about any real provider's fitness for your traffic. Build your own suite from
 your own data before trusting a decision class with anything that matters.
 
+## Canonical Planning
+
+Canonical planning for `howlinstinct` lives in `howl-workspace` (`projects/howlinstinct/`). The `.howlproject` marker (`howlinstinct`) at the root of this repository identifies it as part of that workspace. Contributors can inspect canonical status and plans with `howlproject discover` and `howlproject export`.
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
